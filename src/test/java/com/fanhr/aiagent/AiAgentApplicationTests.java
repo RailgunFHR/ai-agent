@@ -1,4 +1,4 @@
-package org.fanhr.aiagent;
+package com.fanhr.aiagent;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
